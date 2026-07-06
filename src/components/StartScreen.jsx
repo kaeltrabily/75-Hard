@@ -19,23 +19,23 @@ export default function StartScreen() {
       ) : (
         <div style={{ marginBottom: '2rem' }}>
           <h1 className="text-gradient" style={{ fontSize: '4rem', marginBottom: '1rem', letterSpacing: '-2px' }}>
-            75 HARD
+            75 SOFT
           </h1>
           <p style={{ color: 'var(--text-secondary)', fontSize: '1.25rem', maxWidth: '600px', margin: '0 auto' }}>
-            A transformative mental toughness program. No compromises. No excuses.
+            A sustainable lifestyle building program. Build habits, build discipline.
           </p>
         </div>
       )}
 
       <div className="glass-panel" style={{ padding: '2rem', maxWidth: '500px', textAlign: 'left', marginBottom: '2rem' }}>
-        <h3 style={{ marginBottom: '1rem' }}>The Daily Six</h3>
+        <h3 style={{ marginBottom: '1rem' }}>The Daily Checklist</h3>
         <ul style={{ color: 'var(--text-secondary)', listStylePosition: 'inside', lineHeight: '2' }}>
-          <li>Two 45-minute workouts (one MUST be outdoors)</li>
-          <li>Follow a diet (no cheat meals, no alcohol)</li>
-          <li>Drink 1 gallon of water</li>
-          <li>Read 10 pages of nonfiction</li>
+          <li>One 45-minute workout</li>
+          <li>Follow a strict diet (no cheat meals)</li>
+          <li>Drink 4 liters of water</li>
+          <li>Read 10 pages of any book</li>
           <li>Take a progress photo</li>
-          <li>No compromises. Zero exceptions.</li>
+          <li>Complete 5 Daily Prayers (Salah)</li>
         </ul>
       </div>
 

@@ -50,7 +50,7 @@ function challengeReducer(state, action) {
         ...state,
         isActive: false,
         failed: true,
-        failReason: action.payload || 'Failed to complete the Daily Six.'
+        failReason: action.payload || 'Failed to complete the Daily Checklist.'
       };
 
     case 'TOGGLE_PRAYER': {

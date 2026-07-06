@@ -216,7 +216,7 @@ export default function Dashboard() {
               const allDone = tasks.every(t => t.complete);
               if (!allDone) {
                 if (window.confirm("You haven't completed all tasks. If you finish the day now, you will fail the challenge. Are you sure?")) {
-                  dispatch({ type: 'FAIL_CHALLENGE', payload: 'Finished day without completing the Daily Six.' });
+                  dispatch({ type: 'FAIL_CHALLENGE', payload: 'Finished day without completing the Daily Checklist.' });
                 }
               } else {
                 dispatch({ type: 'FINISH_DAY' });
