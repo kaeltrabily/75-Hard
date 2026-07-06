@@ -44,11 +44,11 @@ export default function Dashboard() {
       icon: <Camera size={20} />, complete: viewingData.photo, modal: 'photo' 
     },
     { 
-      id: 'workout1', 
-      label: 'Workout 1 (Outdoor)', 
-      subLabel: '6:00 AM – 6:45 AM', 
-      description: 'The Session: Log your Runna miles or take a brisk 45-minute recovery walk.\nThe Strategy: Getting this done before the sun fully rises beats the New Damietta heat and ensures your outdoor requirement is locked in before your daughter wakes up or the workday derails you.',
-      icon: <Flame size={20} />, complete: viewingData.workout1, modal: null 
+      id: 'workout', 
+      label: '45-Minute Workout', 
+      subLabel: 'Daily Activity', 
+      description: 'Complete one 45-minute workout today.',
+      icon: <Flame size={20} />, complete: viewingData.workout, modal: null 
     },
     { 
       id: 'diet', 
@@ -65,17 +65,10 @@ export default function Dashboard() {
       icon: <Droplets size={20} />, complete: viewingData.waterLiters >= 4, modal: 'water' 
     },
     { 
-      id: 'workout2', 
-      label: 'Workout 2 (Indoor)', 
-      subLabel: '5:30 PM – 6:30 PM', 
-      description: 'The Session: Your standard Push/Pull/Legs hypertrophy session tracking with Hevy.',
-      icon: <Flame size={20} />, complete: viewingData.workout2, modal: null 
-    },
-    { 
       id: 'read', 
       label: 'Read 10 Pages', 
       subLabel: '9:30 PM: The Mindset Check', 
-      description: 'Finish any freelance client work or drafting. Finish the last of your water. Read 10 pages of nonfiction.',
+      description: 'Finish any freelance client work or drafting. Finish the last of your water. Read 10 pages of any book.',
       icon: <BookOpen size={20} />, complete: viewingData.read, modal: 'read' 
     },
     { 

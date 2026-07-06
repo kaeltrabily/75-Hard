@@ -9,9 +9,9 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.ico', 'icon.svg'],
       manifest: {
-        name: '75 Hard Tracker',
-        short_name: '75 Hard',
-        description: 'Track your 75 Hard journey daily',
+        name: '75 Soft Tracker',
+        short_name: '75 Soft',
+        description: 'Track your 75 Soft journey daily',
         theme_color: '#0f172a',
         background_color: '#0f172a',
         display: 'standalone',

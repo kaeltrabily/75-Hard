@@ -4,11 +4,9 @@ import { useChallenge } from '../context/ChallengeContext';
 
 const NOTIFICATION_SCHEDULE = [
   { time: '05:30', title: 'The Morning Anchor', body: 'Take your progress picture now & drink your first liter of water.' },
-  { time: '06:00', title: 'Workout 1 (Outdoor)', body: 'Time for your Runna miles or a brisk 45-min walk.' },
   { time: '07:00', title: 'Breakfast Time', body: 'Eat a diet-compliant breakfast with the family.' },
   { time: '08:00', title: 'Hydration Check', body: 'Workday starts. Keep that marked water bottle nearby.' },
-  { time: '17:30', title: 'Workout 2 (Indoor)', body: 'Time for your Push/Pull/Legs session!' },
-  { time: '21:30', title: 'The Mindset Check', body: 'Wind down and read your 10 pages.' }
+  { time: '21:30', title: 'The Mindset Check', body: 'Wind down and read 10 pages of your book.' }
 ];
 
 export function useNotifications() {

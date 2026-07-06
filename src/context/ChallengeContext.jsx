@@ -12,10 +12,7 @@ const initialState = {
 };
 
 const INITIAL_DAY_STATE = {
-  workout1: false,
-  workout1Type: '',
-  workout2: false,
-  workout2Type: '',
+  workout: false,
   waterLiters: 0,
   read: false,
   readLog: '',
